@@ -1,0 +1,6 @@
+{
+  "name": "Expense Tracker",
+  "description": "Enterprise Expense submission, multi-tier compliance approval system, and multi-currency reporting dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
